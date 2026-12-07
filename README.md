@@ -93,9 +93,3 @@ The report uses a dark cinematic Western-inspired theme, with:
 - Explore Power BI storage using VertiPaq Analyzer
 - Improve dashboard design and data storytelling
 - Create a portfolio-ready interactive Power BI report
-
-
-
-**Created as a personal data analytics portfolio project.**
-
-*This is an unofficial fan-made analytical project and is not affiliated with or endorsed by Rockstar Games.*
